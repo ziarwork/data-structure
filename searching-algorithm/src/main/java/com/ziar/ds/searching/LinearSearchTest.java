@@ -1,8 +1,8 @@
-package com.ziar.ds.core.searching;
+package com.ziar.ds.searching;
 
 import com.ziar.ds.helper.Utils;
 
-import static com.ziar.ds.core.searching.LinearSearch.linearSearch;
+import static com.ziar.ds.searching.LinearSearch.linearSearch;
 
 public class LinearSearchTest {
 

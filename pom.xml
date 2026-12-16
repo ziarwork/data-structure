@@ -8,6 +8,7 @@
     <modules>
         <module>helper</module>
         <module>core-datastructure</module>
+        <module>searching-algorithm</module>
     </modules>
     <name>data-structure</name>
     <description>This project implements the data structure</description>

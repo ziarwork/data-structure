@@ -1,6 +1,6 @@
 
 
-package com.ziar.ds.core.searching;
+package com.ziar.ds.searching;
 
 
 public class LinearSearch {
