@@ -1,11 +1,11 @@
-
-
-package com.ziar.ds.algorithm;
-
+package com.ziar.ds.core.searching;
 
 import com.ziar.ds.helper.Utils;
 
-public class LinearSearch {
+import static com.ziar.ds.core.searching.LinearSearch.linearSearch;
+
+public class LinearSearchTest {
+
     public static void main(String[] args) {
 
         Integer[] intArray = { 20, 35, -15, 7, 55, 1, -22 };
@@ -23,14 +23,4 @@ public class LinearSearch {
 
     }
 
-    public static int linearSearch(Integer[] input, int value) {
-        for (int i = 0; i < input.length; i++) {
-            if (input[i] == value) {
-                System.out.println(value + " element found in array");
-                return i;
-            }
-        }
-        System.out.println(value + " element not found in array");
-        return -1;
-    }
 }
